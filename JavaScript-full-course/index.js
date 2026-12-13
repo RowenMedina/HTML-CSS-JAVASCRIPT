@@ -1,105 +1,118 @@
-console.log("Hello World");
-console.log("I Like pizza");
+  const roll = document.getElementById("roll");
 
+  const label = document.getElementById("myLabel");
 
-// for the window allet on the top
-  /* window.alert("this is an alert")
-window.alert("I Like Pizza");*/
-              
-document.getElementById("myH1").textContent = `Hellow`;
+  const min = 1;
 
-       
+  const max = 6;
 
-  let age =  25;
-  let word = "word";
+  let randomnumbers;
 
-  console.log(age);
-
-  console.log("You are" + age + "Me");
-  
-   
-           
-
-  console.log(typeof age );
+  roll.onclick = function() {
+   label.textContent   = Math.floor(Math.random() * max) + min;
+ 
     
-    document.getElementById("wwe").textContent = word;
-
-       ///////////////////////////////////
- 
-       let username;
-
-        document.getElementById("submit").onclick = function() {
-            username = document.getElementById("MyText").value;
-          document.getElementById("myWelcome").textContent = `hello ${username}`
-            
-                           
-                ///////////////////////
-              
-                 
-        }
-let Raduis ; 
-let circumference ;
-const PI = 3.14159;
-
-  
-
-                  document.getElementById("mySubmit").onclick = function () {
-                 Raduis = document.getElementById("myText").value;
-              Raduis = Number(Raduis);
-                  
-circumference = 2 *  PI *  Raduis;
     
- 
+                                    
   
 
-
-   document.getElementById("final").textContent = circumference + "cm";
-        
-                  }
-
-
-
-                  // Number Count // 
-
-                const decrease =  document.getElementById("decreaseBtn");
-  const increase = document.getElementById("increaseBtn");
-  const reset = document.getElementById("resetBtn");
- const countLabel = document.getElementById("countLabel");
-  
-  
-  
-
-  let point = 0; 
-
-  
-   increase.onclick = function () {
-       point++;
- 
-      countLabel.textContent =  point;
-
-       
-         
-        
    }
 
 
-     decrease.onclick = function () {
-       point--;
-        countLabel.textContent = point;
+    /////// if else statement or Check property
 
-         
-     } 
+    const myInput = document.getElementById("myInput");
 
-      reset.onclick = function() {
-        
-          point = 0;
+    const myButton = document.getElementById("myButton");
 
-        countLabel.textContent = point;
+    const result = document.getElementById("result");
 
+
+
+     let number; 
+
+                   
+
+      
+     myButton.onclick = function () {
+            number = myInput.value;
+     number = Number(number);
+         if (number >= 100) {
+         result.textContent = "Matanda kana";
+       
+          }  else if (number >= 18) {
+         result.textContent = "Pwede ka Dito";
+       
+        }
+          else  {
+       
+           result.textContent = "Dapat 18 pataas ka";
+               
+                                
+              
+               }   
+
+          }
+     
+
+      const subscribe  = document.getElementById("checkbox");
+       const visa  = document.getElementById("VisaBtn");
+        const MasterPaypal  = document.getElementById("MasterBtn");
+         const PayPal  = document.getElementById("PayPalBtn");
+          const Mysubmit  = document.getElementById("Mysubmit");
+           const  subresult   = document.getElementById("subresult");
+                const  paymentresult  = document.getElementById("paymentresult");
+               
+                    
+               
+             
+             Mysubmit.onclick = function () {
+                  if (subscribe.checked) {
+                    subresult.textContent = "You Are Subscribe";
+                  } 
+             else {
+                  subresult.textContent = "You Are Not Subscribe";
+             }
+               
+             if (visa.checked) {
+                  paymentresult.textContent = "You Are Paying With Visa";
+             }
+              
+             else if(MasterPaypal.checked) {
+                   paymentresult.textContent = "You Are Paying With MasterPaypal ";
+             }
+               else if (PayPal.checked) {
+       paymentresult.textContent = "You Are Paying With PayPal "; 
+               }
+           else {
+               paymentresult.textContent = "You Must Click a payment type "; 
+           }
+              }
+              
+              ///// ternary operator 
+
+
+
+              let time = 12;
+
+              let now = time >=1 ? "Matulog kana" : "1 Hour pa sigeh";
+
+              console.log(now);
+
+       
+                
+      
+
+
+
+
+
+   
+ 
 
                   
 
-      }
+      
        
 
 

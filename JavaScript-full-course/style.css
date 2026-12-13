@@ -1,51 +1,17 @@
 body{
-   font-family: verdana;
-   font-size: 20px;
-
-
-}
-
-#countLabel {
-    display: block;
-   font-size: 100px;
-   text-align: center;
-  
-   font-family: helvetica; 
-
-
-
-}  
-
-.btnContainer{
-    text-align: center;
+   font-family: Verdana;
    
-   }
-
- .buttons{
- 
-   color: white; 
-  background-color: blue;
-    padding: 10px 20px;
-  font-size: 1.5em;
-  border-radius: 5px;
-   cursor: pointer;
-  transition: background-color 0.25s;
-}
- 
-.buttons:hover {
-   background-color: rgb(123, 123, 250);
-}
-  
-  
-
-#roll {
-   
-    text-align: center;
-
      
 
-        
-    
-    
+}
 
- }  
+  #roll  {
+     color: white;
+     background-color: blue;
+      padding: 5px 25px;
+      font-size: 3em;
+      border-radius: 5px;
+      cursor: pointer;
+  }
+
+  
